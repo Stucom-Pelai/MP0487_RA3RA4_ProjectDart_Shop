@@ -60,6 +60,11 @@ void main() {
       expect(validateProductId('abc', 4), isNull);
       expect(validateProductId(null, 4), isNull);
     });
+
+    test('#7.1 welcome message should display the shop name in upper case', () {
+      expect(AppConstants.welcomeMessage, contains('MARKMEDIA SHOP'));
+      expect(AppConstants.welcomeMessage, isNot(contains('MarkMedia Shop')));
+    });
   });
 
   group('Integration Tests', () {
